@@ -16,6 +16,7 @@ I closely follow the latest research in AIOps and agent infrastructure, and occa
 
 - **[Dec. 2026]** New blog post: [What State Does an Agent Sandbox Really Hold?](/2026/12/28/agent-sandbox-state.html)
 - **[Nov. 2026]** I gave an invited talk on agent sandboxes, "State-Centric: Rethinking the Agent Execution Environment," for Tencent's CubeSandbox team.
+- **[Nov. 2026]** I passed my preliminary exam and am now a Ph.D. candidate!
 - **[Oct. 2026]** New blog post: [A Survey of Agent Sandboxes: Big Tech Is Optimizing the Wrong Target](/2026/10/15/agent-sandbox-survey.html).
 - **[Jul. 2026]** Our paper CognixShield: PoV-Guided Vulnerable API Usage Detection in Large Codebases via LLMs is accepted at ESEM 2026!
 - **[Jun. 2026]** I am serving as a Program Committee member for the [AgenticSE Workshop at KDD 2026](https://agent-se.github.io/).
@@ -23,11 +24,6 @@ I closely follow the latest research in AIOps and agent infrastructure, and occa
 - **[Mar. 2026]** New blog post: [System Infrastructure for the Agent Era: Recap of the First AgenticOS Workshop](/2026/03/27/ai-infra-agenticos-workshop.html).
 - **[Mar. 2026]** Our paper AgentCgroup received the **Best Paper Award** at AgenticOS 2026!
 - **[Mar. 2026]** New blog post: [Agent Management: The Deterministic Boundaries of AI Coding](/2026/03/07/agent-coding-deterministic-boundary.html).
-- **[Mar. 2026]** I am presenting our paper on LLM-driven WAF rule generation at AgenticOS 2026 on March 23. See you in Pittsburgh!
-- **[Mar. 2026]** Our work AgentCgroup: Understanding and Controlling OS Resources of AI Agents is accepted at AgenticOS 2026.
-- **[Feb. 2026]** New blog post: [End-to-End Evolution for Unknown Failures: CloudMate's Adaptive Path Exploration](/2026/02/14/cloudmate-adaptive-path.html).
-- **[Jan. 2026]** New blog post: [How AIOps Systems Should Evolve with Software: Lessons from CloudMate](/2026/01/03/cloudmate-knowledge-evolution.html).
-- **[Dec. 2025]** New blog post: [Will LLMs Disrupt Traditional Operations? A Survey of AI-Driven Ops](/2025/12/19/aiops-frontier-survey.html).
 - **[Aug. 2024]** Ph.D. study at Virginia Tech begins!
 
 ## Publications
