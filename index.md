@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student in Computer Science at Virginia Tech, advised by [Prof. Dan Williams](https://people.cs.vt.edu/djwillia/). I build system infrastructure for AI agents, currently sandboxes: what state an agent really needs between tool calls, and how the guest kernel, the VMM and snapshots should change once you know. Previously, I worked on container networking at Alibaba Cloud and was a visiting researcher at Carnegie Mellon University.
+I am a Ph.D. candidate in Computer Science at Virginia Tech, advised by [Prof. Dan Williams](https://people.cs.vt.edu/djwillia/). I build system infrastructure for AI agents, currently sandboxes: what state an agent really needs between tool calls, and how the guest kernel, the VMM and snapshots should change once you know. Previously, I worked on container networking at Alibaba Cloud and was a visiting researcher at Carnegie Mellon University.
 
 **I am looking for a Summer 2027 internship and full-time roles in systems and agent infrastructure. I expect to graduate in December 2027.** Email me at [quanzhif@vt.edu](mailto:quanzhif@vt.edu).
 

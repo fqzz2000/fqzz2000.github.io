@@ -130,7 +130,7 @@ So far, the best results have come from the simplest approach of all: dropping t
 
 If you are also interested in this direction or in the details of our experiments, I would love to hear from you.
 
-And finally, a little advertisement for myself. I am a Ph.D. student in Computer Science at Virginia Tech working on operating systems, expecting to graduate in December 2027. My main focus right now is agent sandboxes. I am actively looking for a Summer 2027 internship and full-time positions after that, and I welcome all kinds of systems-related opportunities. You can reach me through [my homepage](/).
+And finally, a little advertisement for myself. I am a Ph.D. candidate in Computer Science at Virginia Tech working on operating systems, expecting to graduate in December 2027. My main focus right now is agent sandboxes. I am actively looking for a Summer 2027 internship and full-time positions after that, and I welcome all kinds of systems-related opportunities. You can reach me through [my homepage](/).
 
 <a id="dsec"></a>
 
