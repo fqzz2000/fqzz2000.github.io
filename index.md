@@ -4,7 +4,9 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student in Computer Science at Virginia Tech, advised by [Prof. Dan Williams](https://people.cs.vt.edu/djwillia/), researching system infrastructure for the age of AI agents. My current work explores how operating systems and cloud infrastructure must evolve to support the demands of autonomous agent workloads. Previously, I contributed to container network core modules at Alibaba Cloud and conducted visiting research at Carnegie Mellon University.
+I am a Ph.D. student in Computer Science at Virginia Tech, advised by [Prof. Dan Williams](https://people.cs.vt.edu/djwillia/). I build system infrastructure for AI agents, currently sandboxes: what state an agent really needs between tool calls, and how the guest kernel, the VMM and snapshots should change once you know. Previously, I worked on container networking at Alibaba Cloud and was a visiting researcher at Carnegie Mellon University.
+
+**I am looking for a Summer 2027 internship and full-time roles in systems and agent infrastructure. I expect to graduate in December 2027.** Email me at [quanzhif@vt.edu](mailto:quanzhif@vt.edu).
 
 I am a founding member of [AgentsZone](https://www.agentszone.ai/), a practitioner community dedicated to agent-driven software development. I am also the lead author of [*Harness Engineering Playbook*](https://agents-zone.github.io/harness-engineering-playbook/), a systematic framework for agent-driven software engineering drawn from the practices of hundreds of real-world practitioners.
 
@@ -12,18 +14,20 @@ I closely follow the latest research in AIOps and agent infrastructure, and occa
 
 ## News
 
-- **[Oct. 2026]** New blog post: [A Survey of Agent Sandboxes: Big Tech Is Optimizing the Wrong Target](/blog).
+- **[Dec. 2026]** New blog post: [What State Does an Agent Sandbox Really Hold?](/2026/12/28/agent-sandbox-state.html)
+- **[Nov. 2026]** I gave an invited talk on agent sandboxes, "State-Centric: Rethinking the Agent Execution Environment," for Tencent's CubeSandbox team.
+- **[Oct. 2026]** New blog post: [A Survey of Agent Sandboxes: Big Tech Is Optimizing the Wrong Target](/2026/10/15/agent-sandbox-survey.html).
 - **[Jul. 2026]** Our paper CognixShield: PoV-Guided Vulnerable API Usage Detection in Large Codebases via LLMs is accepted at ESEM 2026!
 - **[Jun. 2026]** I am serving as a Program Committee member for the [AgenticSE Workshop at KDD 2026](https://agent-se.github.io/).
 - **[May 2026]** I am honored to receive the **Pratt Fellowship Award** for the 2026–27 academic year. Thanks to VT CS and my advisor!
-- **[Mar. 2026]** New blog post: [System Infrastructure for the Agent Era: Recap of the First AgenticOS Workshop](/blog).
+- **[Mar. 2026]** New blog post: [System Infrastructure for the Agent Era: Recap of the First AgenticOS Workshop](/2026/03/27/ai-infra-agenticos-workshop.html).
 - **[Mar. 2026]** Our paper AgentCgroup received the **Best Paper Award** at AgenticOS 2026!
-- **[Mar. 2026]** New blog post: [Agent Management: The Deterministic Boundaries of AI Coding](/blog).
+- **[Mar. 2026]** New blog post: [Agent Management: The Deterministic Boundaries of AI Coding](/2026/03/07/agent-coding-deterministic-boundary.html).
 - **[Mar. 2026]** I am presenting our paper on LLM-driven WAF rule generation at AgenticOS 2026 on March 23. See you in Pittsburgh!
 - **[Mar. 2026]** Our work AgentCgroup: Understanding and Controlling OS Resources of AI Agents is accepted at AgenticOS 2026.
-- **[Feb. 2026]** New blog post: [End-to-End Evolution for Unknown Failures: CloudMate's Adaptive Path Exploration](/blog).
-- **[Jan. 2026]** New blog post: [How AIOps Systems Should Evolve with Software: Lessons from CloudMate](/blog).
-- **[Dec. 2025]** New blog post: [Will LLMs Disrupt Traditional Operations? A Survey of AI-Driven Ops](/blog).
+- **[Feb. 2026]** New blog post: [End-to-End Evolution for Unknown Failures: CloudMate's Adaptive Path Exploration](/2026/02/14/cloudmate-adaptive-path.html).
+- **[Jan. 2026]** New blog post: [How AIOps Systems Should Evolve with Software: Lessons from CloudMate](/2026/01/03/cloudmate-knowledge-evolution.html).
+- **[Dec. 2025]** New blog post: [Will LLMs Disrupt Traditional Operations? A Survey of AI-Driven Ops](/2025/12/19/aiops-frontier-survey.html).
 - **[Aug. 2024]** Ph.D. study at Virginia Tech begins!
 
 ## Publications
